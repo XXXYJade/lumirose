@@ -1,0 +1,51 @@
+site_name: LumiRose
+site_description: LumiRose 开发者文档
+site_url: https://xxxyjade.github.io/lumirose/
+repo_url: https://github.com/XXXYJade/lumirose
+repo_name: XXXYJade/lumirose
+edit_uri: edit/master/docs/
+docs_dir: docs
+strict: true
+
+theme:
+  name: material
+  language: zh
+  font: false
+  logo: assets/rose.svg
+  favicon: assets/rose.svg
+  features:
+    - content.code.copy
+    - content.tabs.link
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色
+
+extra_css:
+  - assets/extra.css
+
+# 单页站点不需要搜索，显式关闭 Material 默认自带的 search 插件
+plugins: []
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 2
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences

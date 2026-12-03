@@ -1,0 +1,42 @@
+### 构建产物 ###
+target/
+site/
+
+### Python 文档工具链 ###
+.venv/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+
+### VS Code ###
+.vscode/
+
+### Eclipse ###
+.classpath
+.project
+.factorypath
+.settings
+.apt_generated
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+### 系统文件 ###
+.DS_Store
+Thumbs.db
+
+### 日志 ###
+*.log
+
+### 本地笔记与编辑器状态 ###
+.obsidian/
